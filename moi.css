@@ -1,0 +1,41 @@
+body{
+    background-image: url("moi.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    text-align: center;
+  
+    
+    
+}
+
+nav a{
+    margin-left: 30px;
+    color: rgb(3, 203, 217);
+    text-decoration:none;
+    text-align: unset;
+    font-weight: bold;
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px;
+    margin: 10px;
+    transform:rotate(10deg);
+    font-size: 40px;
+
+}
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: wheat;
+    transform: scale(1.1);
+    margin: 20px;
+    padding: 0%;
+}
+h2 {
+    color: rgb(165, 85, 241);
+    display: flex;
+    justify-content: flex-start;
+    font-size: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+    background-position: center;
+}

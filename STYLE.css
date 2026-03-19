@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+
+}
+body{
+background: #1c99c7;
+color: rgb(255, 253, 254);
+animation-timing-function: fadeIn 1.5s ease-in;
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: rgb(45, 4, 149);
+    backdrop-filter: blur(10px);
+    position: 100%;
+   
+}
+header:hover{
+    background: rgba(9, 175, 59, 0.15);
+
+}
+
+nav a{
+    margin-left: 30px;
+    color: rgb(3, 203, 217);
+    text-decoration-style: wavy;
+}
+
+.menu-toggle{
+    display: none;
+    cursor:pointer;
+}
+.hero{
+    height: 100vh;
+    display: flow-root;
+    flex-direction: unset;
+    justify-content: baseline;
+    background: linear-gradient(135deg,#ae1543,#97979733,rgb(123, 231, 123));
+}
+
+.hero button{
+    margin-top: 50px;
+    padding: 12px 25px;
+    border: brown;
+    color: #1bb27d;
+    cursor: pointer;
+}
+
+section{
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.projects{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.project{
+    background: rgba(255,255,255,0.08);
+    padding: 25px;
+    border-radius: 15px;
+    width: 250px;
+    transition: 0.7s;
+    gap: 40px;
+    display: flex;
+    justify-content: center;
+
+}
+
+.projet:hover{
+    transform: scale(1.09);
+}
+
+form{
+    max-width: 4oopx;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+input,textarea{
+    margin: 10px,0;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+}
+
+button{
+    background: #6366f1;
+    color: beige;
+    text-align: center;
+}
+
+footer{
+    padding: 80px;
+    background: linear-gradient(135deg,rgb(67, 118, 177),pink,rgb(241, 69, 241),rgb(83, 30, 30));
+    text-align: center;
+    
+}
+
+@media(max-xidth:768px){
+    nav{
+        display: none;
+        flex-direction: column;
+        background-color: #0f172a;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 200;
+    }
+    nav.active{
+        display: flex;
+    }
+    .menu-toggle{
+        display: block;
+    }
+}

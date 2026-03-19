@@ -1,0 +1,9 @@
+
+
+body{
+    background: pink;
+    background-repeat: unset;
+    text-align: center;
+    padding: 10%;
+    transform: scale(1.09);
+}
